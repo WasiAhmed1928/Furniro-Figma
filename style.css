@@ -1,0 +1,148 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Navbar start*/
+nav {
+    height: 80px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.nav-logo {
+    display: flex;
+}
+
+.nav-links ul {
+    display: flex;
+    gap: 60px;
+    list-style: none;
+    font-weight: bold;
+    color: #333;
+}
+
+.nav-links ul>li:hover {
+    color: #B88E2F;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.nav-icons {
+    display: flex;
+    gap: 30px;
+    color: #333;
+    cursor: pointer;
+}
+
+.nav-icons a>i {
+    font-size: 20px;
+    color: #333;
+    cursor: pointer;
+}
+/* Navbar end */
+
+/* Section 1 start */
+.sec1-img {  
+    width: 100%;
+    height: 715px;  
+    background-image: url("./Assets/sec-1.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    padding-right: 60px;
+}
+
+.sec1-cnt {
+    width: 580px;
+    height: 400px;
+    border-radius: 10px;
+    padding: 50px;
+    background-color: #FFF3E3;
+}
+
+.sec1-cnt p {
+    font-weight: bold;
+    font-size: 18px;
+    color: #333;
+}
+
+.sec1-cnt h2 {
+    color: #B88E2F;
+    font-size: 45px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.sec1-cnt button {
+    border: none;
+    color: white;
+    background-color: #B88E2F;
+    font-weight: bold;
+    padding: 20px 50px 20px 50px;
+    margin-top: 40px;
+}
+
+.sec1-cnt button:hover {
+    background-color: #c7a149;
+    transition: 0.3s;
+    cursor: pointer;
+}
+/* Section 1 end */
+
+/* Section 2 start */
+.sec-2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.sec2 {
+    height: 685px; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+}
+
+.sec2-cnt {
+    padding: 50px;
+}
+
+.sec2-cnt h3 {
+    font-size: 30px;
+    padding-bottom: 10px;
+}
+
+.sec2-cnt p{
+    color: #555;
+    letter-spacing: 0.5px;
+}
+
+.sec2-imgs {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+}
+
+.sec2-imgs>div>img {
+    width: 350px;
+    height: 480px;
+    border-radius: 10px;
+}
+
+.sec2-imgs>div>p {
+    padding: 25px;
+    font-weight: bold;
+    font-size: 18px;
+}
+/* Section 2 end */
+
